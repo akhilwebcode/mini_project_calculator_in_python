@@ -1,3 +1,4 @@
 # Calculator operator in python
 
-##(img)[!img/1.png]
+##Image
+<img src="img/1.png" />
